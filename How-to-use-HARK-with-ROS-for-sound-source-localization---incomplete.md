@@ -6,7 +6,7 @@ Then, install necessary Hark-ROS packages:
 ```
 sudo apt-get install hark-ros-stacks-xxx
 ``` 
-2. Ror publishing and subscribing ROS msgs and srvs from/to HARK:
+2. For publishing and subscribing ROS msgs and srvs from/to HARK:
 ```
 sudo apt-get install hark-ros-xxx
 ```
